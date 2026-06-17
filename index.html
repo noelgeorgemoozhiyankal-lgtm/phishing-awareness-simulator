@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phishing Awareness Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Phishing Awareness Simulator</h1>
+
+<div class="email">
+    <h3>Sample Email</h3>
+
+    <p><b>From:</b> support@paypa1.com</p>
+
+    <p>
+    Dear User,<br><br>
+    Your account has been suspended.
+    Click the link below immediately to verify your account.
+    </p>
+
+    <a href="#">Verify Account</a>
+
+    <br><br>
+
+    <label>
+        <input type="checkbox" id="sender">
+        Suspicious Sender Address
+    </label>
+
+    <br>
+
+    <label>
+        <input type="checkbox" id="urgent">
+        Urgent Language
+    </label>
+
+    <br>
+
+    <label>
+        <input type="checkbox" id="link">
+        Suspicious Link
+    </label>
+
+    <br><br>
+
+    <button onclick="checkAnswers()">
+        Submit
+    </button>
+
+    <h2 id="result"></h2>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
